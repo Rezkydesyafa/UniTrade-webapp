@@ -1,0 +1,19 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: 'Urbanist', sans-serif;
+  --color-accent: #1A1A1A;
+}
+
+/* Custom Utilities if needed */
+@layer utilities {
+  .text-shadow {
+    text-shadow: 0 2px 4px rgba(0,0,0,0.1);
+  }
+}
+
+body {
+  font-family: var(--font-sans);
+  color: #1A1A1A;
+  background-color: #F8F9FA; /* Light gray bg for better contrast */
+}
